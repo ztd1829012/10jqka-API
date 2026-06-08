@@ -679,13 +679,13 @@ for _ in range(16):
     server_key += int.to_bytes(random.randint(0, 255), 1, byteorder='little', signed=False)
 
 # 券商账户
-wtaccount = ''
+wtaccount = '59016940'
 # 券商密码
-wtpassword = ''
+wtpassword = '159016940'
 # 券商参数
-qsid = ''
-wtid = ''
-dtkltype = ''
+qsid = '331'
+wtid = '3917'
+dtkltype = '1'
 
 # 测试的时候, 部分参数需要固定
 if constants.debug == 1:
